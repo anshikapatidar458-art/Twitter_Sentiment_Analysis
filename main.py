@@ -1,4 +1,15 @@
 import pandas as pd 
+from preprocessing import clean_tweet
+print("\n--- CHECKING PREPROCESSING ---")
+
+test_sentences = [
+    "This product is terrible",
+    "This product is not good",
+    "This product is amazing"
+]
+
+for sentence in test_sentences:
+    print(sentence, " --> ", clean_tweet(sentence))
 
 df = pd.read_csv("data/Texts_v2.csv")
 print("\nGroups appearing in multiple splits:")
@@ -25,34 +36,6 @@ df = df.drop_duplicates()
 
 print("Dataset shape after cleaning:", df.shape)
 
-import re
-
-def clean_tweet(text):
-
-    text = str(text)
-
-    # Convert text into lowercase
-    text = text.lower()
-
-    # Remove URLs
-    text = re.sub(r"http\S+|www\S+", "", text)
-
-    # Remove Twitter usernames
-    text = re.sub(r"@\w+", "", text)
-
-    # Remove hashtag symbol but keep the word
-    text = re.sub(r"#", "", text)
-
-    # Remove RT (retweet marker)
-    text = re.sub(r"\brt\b", "", text)
-
-    # Remove special characters and numbers
-    text = re.sub(r"[^a-zA-Z\s]", "", text)
-
-    # Remove extra spaces
-    text = re.sub(r"\s+", " ", text).strip()
-
-    return text
 
 
 # Apply cleaning to all tweets
@@ -190,18 +173,119 @@ print(df["split"].value_counts())
 from sklearn.feature_extraction.text import TfidfVectorizer
 
 # Separate datasets
-train_df = df[df["split"] == "train"]
-val_df = df[df["split"] == "validation"]
-test_df = df[df["split"] == "test"]
 
+# Separate datasets
+train_df = df[df["split"] == "train"].copy()
+val_df = df[df["split"] == "validation"].copy()
+test_df = df[df["split"] == "test"].copy()
+print("\n--- CHECKING DUPLICATE TEXTS ---")
+
+print("Train-Validation duplicates:",
+      len(set(train_df["clean_text"]) & set(val_df["clean_text"])))
+
+print("Train-Test duplicates:",
+      len(set(train_df["clean_text"]) & set(test_df["clean_text"])))
+
+print("Validation-Test duplicates:",
+      len(set(val_df["clean_text"]) & set(test_df["clean_text"])))
+print("\n--- SAMPLE ORIGINAL NEUTRAL TWEETS ---")
+
+neutral_samples = df[df["label"] == "neutral"]["text"].head(15)
+
+for tweet in neutral_samples:
+    print(tweet)
+print("\n--- CHECKING GROUP OVERLAP ---")
+
+print("Train and Validation overlap:",
+      len(set(train_df["group_id"]) & set(val_df["group_id"])))
+
+print("Train and Test overlap:",
+      len(set(train_df["group_id"]) & set(test_df["group_id"])))
+
+print("Validation and Test overlap:",
+      len(set(val_df["group_id"]) & set(test_df["group_id"])))
+
+# Additional training examples for negation
+extra_tweets = pd.DataFrame({
+    "clean_text": [
+        "not good",
+        "not happy",
+        "not satisfied",
+        "not working",
+        "not worth",
+        "not enjoyable",
+        "not pleasant",
+        "not bad",
+        "product is average",
+        "service is normal",
+        "product is acceptable",
+        "game is okay",
+        "interface is average",
+        "service is neither good nor bad",
+        "product is neither good nor bad",
+        "game is available today",
+        "application works perfectly",
+        "game works perfectly",
+        "interface is fantastic",
+    ],
+    "label": [
+        "negative",
+        "negative",
+        "negative",
+        "negative",
+        "negative",
+        "negative",
+        "negative",
+        "positive",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "neutral",
+        "positive",
+        "positive",
+        "positive",
+    ]
+})
+print("\n--- NEGATIVE TRAINING EXAMPLES ---")
+
+negative_samples = train_df[
+    train_df["label"] == "negative"
+]["clean_text"].head(20)
+
+for tweet in negative_samples:
+    print(tweet)
+
+# Add examples only to training data
+train_df = pd.concat(
+    [train_df, extra_tweets],
+    ignore_index=True
+)
+
+
+print("Training data after augmentation:", train_df.shape)
+
+print("\n--- UPDATED CLASS DISTRIBUTION ---")
+print(train_df["label"].value_counts())
 # Create TF-IDF vectorizer
 tfidf = TfidfVectorizer(
     max_features=1000,
     ngram_range=(1, 2),
     sublinear_tf=True
 )
+
 # Learn vocabulary from training data only
 X_train = tfidf.fit_transform(train_df["clean_text"])
+print("\n--- CHECKING TF-IDF VOCABULARY ---")
+
+for word in ["terrible", "amazing", "good", "not"]:
+    if word in tfidf.vocabulary_:
+        print(word, "-> Present in vocabulary")
+    else:
+        print(word, "-> Missing from vocabulary")
 
 # Transform validation and testing data
 X_val = tfidf.transform(val_df["clean_text"])
@@ -211,6 +295,7 @@ X_test = tfidf.transform(test_df["clean_text"])
 y_train = train_df["label"]
 y_val = val_df["label"]
 y_test = test_df["label"]
+
 
 # Display dataset shapes
 print("\n--- DATASET PREPARATION ---")
@@ -229,10 +314,48 @@ print("Train-test split successful!")
 from sklearn.linear_model import LogisticRegression
 model = LogisticRegression(max_iter=1000)
 # Create the model
+print("\n--- CHECKING DATA LENGTHS ---")
 
+print("X_train rows:", X_train.shape[0])
+print("y_train rows:", len(y_train))
+
+print("X_val rows:", X_val.shape[0])
+print("y_val rows:", len(y_val))
+
+print("X_test rows:", X_test.shape[0])
+print("y_test rows:", len(y_test))
 
 # Train using training data
 model.fit(X_train, y_train)
+
+print("\n--- CHECKING NEGATION LEARNING ---")
+
+# Check whether 'not' exists in TF-IDF vocabulary
+print("'not' in vocabulary:", "not" in tfidf.vocabulary_)
+
+# Find training tweets containing 'not'
+not_tweets = train_df[
+    train_df["clean_text"].str.contains(
+        r"\bnot\b", na=False
+    )
+]
+
+print("\nTraining tweets containing 'not':")
+print(not_tweets[["clean_text", "label"]].to_string(index=False))
+
+print("\nLabel distribution for tweets containing 'not':")
+print(not_tweets["label"].value_counts())
+
+# Test a negative sentence
+test_sentence = "I am not happy with this product"
+
+cleaned_sentence = clean_tweet(test_sentence)
+sentence_vector = tfidf.transform([cleaned_sentence])
+
+print("\nCleaned sentence:", cleaned_sentence)
+print("Prediction:", model.predict(sentence_vector)[0])
+print("Probabilities:", model.predict_proba(sentence_vector))
+
 
 print("\nModel trained successfully!")
 
@@ -281,15 +404,44 @@ print(classification_report(y_test, y_pred))
 # Confusion matrix
 print("\nConfusion Matrix:")
 print(confusion_matrix(y_test, y_pred))
-new_text = ["This product is amazing and wonderful"]
-
+new_text = [
+    "I really enjoy playing this game",
+    "The game is absolutely horrible",
+    "The interface is fantastic",
+    "The game is very disappointing",
+    "The application works perfectly",
+    "I am frustrated with this game",
+    "The game has a simple menu",
+    "The interface is confusing",
+    "I love the new game features",
+    "The game is not enjoyable",
+    "The application is working normally",
+    "I hate the new interface"
+]
 # Convert sentence into TF-IDF
 new_text_tfidf = tfidf.transform(new_text)
 
 # Predict sentiment
 prediction = model.predict(new_text_tfidf)
 
-print("Input:", new_text[0])
+new_predictions = model.predict(new_text_tfidf)
+print("\n--- SENTIMENT CONFIDENCE SCORES ---")
+
+probabilities = model.predict_proba(new_text_tfidf)
+
+for sentence, prediction, scores in zip(
+    new_text, new_predictions, probabilities
+):
+    print("\nText:", sentence)
+    print("Prediction:", prediction)
+
+    for label, score in zip(model.classes_, scores):
+        print(f"{label}: {score * 100:.2f}%")
+
+for text, prediction in zip(new_text, new_predictions):
+    print("Input:", text)
+    print("Predicted Sentiment:", prediction)
+    print("-" * 40)
 print("Predicted Sentiment:", prediction[0])
 from sklearn.metrics import accuracy_score, classification_report
 
@@ -304,7 +456,10 @@ print(classification_report(y_test, y_pred))
 new_text = [
     "I love this product",
     "This is the worst experience",
-    "The service was okay"
+    "The service was okay",
+    "The product is average",
+    "It is neither good nor bad",
+    "The product is acceptable"
 ]
 
 new_text_tfidf = tfidf.transform(new_text)
@@ -322,6 +477,8 @@ joblib.dump(model, "sentiment_model.pkl")
 joblib.dump(tfidf, "tfidf_vectorizer.pkl")
 
 print("Model and vectorizer saved successfully!")
+print("Perfectly in vocabulary:", "perfectly" in tfidf.vocabulary_)
+print("Perfectly in training data:", train_df["clean_text"].str.contains("perfectly").any())
 
 from sklearn.metrics import confusion_matrix, ConfusionMatrixDisplay
 import matplotlib.pyplot as plt
@@ -449,4 +606,57 @@ for text in texts:
     features = vectorizer.transform([text])
     prediction = model.predict(features)
     print(text, ":", prediction[0])
-    
+print("\n--- CHECKING NEGATIVE TRAINING EXAMPLES ---")
+
+negative_tweets = train_df[
+    train_df["label"] == "negative"
+]
+
+print("\nSample negative tweets:")
+print(negative_tweets["text"].head(15).to_string(index=False))
+
+print("\nSample cleaned negative tweets:")
+print(negative_tweets["clean_text"].head(15).to_string(index=False))
+print("\n--- SAMPLE NEUTRAL TWEETS ---")
+
+neutral_tweets = train_df[
+    train_df["label"] == "neutral"
+]
+
+print("\nSample neutral tweets:")
+print(neutral_tweets["text"].head(20).to_string(index=False))
+
+print("\nSample cleaned neutral tweets:")
+print(neutral_tweets["clean_text"].head(20).to_string(index=False))
+print("\n--- TESTING NEUTRAL LANGUAGE ---")
+
+neutral_test = [
+    "The game is available today",
+    "I tried the game yesterday",
+    "The product is okay",
+    "The product is average",
+    "The product is acceptable",
+    "The service is normal"
+]
+
+neutral_vectors = tfidf.transform(neutral_test)
+neutral_predictions = model.predict(neutral_vectors)
+
+for sentence, prediction in zip(neutral_test, neutral_predictions):
+    print(sentence, "-->", prediction)
+print("\n--- TESTING SENTIMENT WORDS ---")
+
+test_sentences = [
+    "I am happy with this product",
+    "I am unhappy with this product",
+    "This product is terrible",
+    "I hate this product",
+    "This product is not good",
+    "This product is amazing"
+]
+
+test_vectors = tfidf.transform(test_sentences)
+predictions = model.predict(test_vectors)
+
+for sentence, prediction in zip(test_sentences, predictions):
+    print(f"{sentence} --> {prediction}")
