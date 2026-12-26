@@ -1,7 +1,7 @@
 import streamlit as st
 import joblib
 
-from main import clean_tweet
+from preprocessing import clean_tweet
 
 # Load saved model and vectorizer
 model = joblib.load("sentiment_model.pkl")
@@ -26,6 +26,11 @@ if st.button("Analyze Sentiment"):
         cleaned_tweet = clean_tweet(tweet)
         tweet_vector = vectorizer.transform([cleaned_tweet])
         prediction = model.predict(tweet_vector)[0]
+        st.write("Original Tweet:", tweet)
+        st.write("Cleaned Tweet:", cleaned_tweet)
+        st.write("Model Prediction:", prediction)
+        st.write("Class Probabilities:", model.predict_proba(tweet_vector))
+        st.write("Model Classes:", model.classes_)
 
         st.subheader("Prediction Result")
         st.success(f"Sentiment: {prediction}")
