@@ -1,0 +1,601 @@
+text_id,group_id,text,label,split,clean_text
+T001,topic_game,The game is amazing.,positive,train,the game is amazing
+T002,topic_game,I love this game.,positive,train,i love this game
+T003,topic_game,The game works really well.,positive,train,the game work really well
+T004,topic_game,I am happy with the game.,positive,train,i am happy with the game
+T005,topic_game,The game is excellent.,positive,train,the game is excellent
+T006,topic_game,I had a wonderful experience with the game.,positive,train,i had a wonderful experience with the game
+T007,topic_game,The game is good and easy to use.,positive,train,the game is good and easy to use
+T008,topic_game,I am impressed by the game.,positive,train,i am impressed by the game
+T009,topic_game,The game is awesome.,positive,train,the game is awesome
+T010,topic_game,I am satisfied with the game.,positive,train,i am satisfied with the game
+T011,topic_game,The game is terrible.,negative,train,the game is terrible
+T012,topic_game,I hate this game.,negative,train,i hate this game
+T013,topic_game,The game works very poorly.,negative,train,the game work very poorly
+T014,topic_game,I am unhappy with the game.,negative,train,i am unhappy with the game
+T015,topic_game,The game is bad.,negative,train,the game is bad
+T016,topic_game,I had an awful experience with the game.,negative,train,i had an awful experience with the game
+T017,topic_game,The game is disappointing.,negative,train,the game is disappointing
+T018,topic_game,I am frustrated by the game.,negative,train,i am frustrated by the game
+T019,topic_game,The game is unreliable.,negative,train,the game is unreliable
+T020,topic_game,I am dissatisfied with the game.,negative,train,i am dissatisfied with the game
+T021,topic_game,The game is available today.,neutral,train,the game is available today
+T022,topic_game,I tried the game yesterday.,neutral,train,i tried the game yesterday
+T023,topic_game,The game has a settings menu.,neutral,train,the game ha a setting menu
+T024,topic_game,The game was released this week.,neutral,train,the game wa released this week
+T025,topic_game,I have installed the game.,neutral,train,i have installed the game
+T026,topic_game,The game has three sections.,neutral,train,the game ha three section
+T027,topic_game,The game is on my device.,neutral,train,the game is on my device
+T028,topic_game,I opened the game this morning.,neutral,train,i opened the game this morning
+T029,topic_game,The game is listed on the website.,neutral,train,the game is listed on the website
+T030,topic_game,The game is part of the package.,neutral,train,the game is part of the package
+T031,topic_interface,The interface is amazing.,positive,train,the interface is amazing
+T032,topic_interface,I love this interface.,positive,train,i love this interface
+T033,topic_interface,The interface works really well.,positive,train,the interface work really well
+T034,topic_interface,I am happy with the interface.,positive,train,i am happy with the interface
+T035,topic_interface,The interface is excellent.,positive,train,the interface is excellent
+T036,topic_interface,I had a wonderful experience with the interface.,positive,train,i had a wonderful experience with the interface
+T037,topic_interface,The interface is good and easy to use.,positive,train,the interface is good and easy to use
+T038,topic_interface,I am impressed by the interface.,positive,train,i am impressed by the interface
+T039,topic_interface,The interface is awesome.,positive,train,the interface is awesome
+T040,topic_interface,I am satisfied with the interface.,positive,train,i am satisfied with the interface
+T041,topic_interface,The interface is terrible.,negative,train,the interface is terrible
+T042,topic_interface,I hate this interface.,negative,train,i hate this interface
+T043,topic_interface,The interface works very poorly.,negative,train,the interface work very poorly
+T044,topic_interface,I am unhappy with the interface.,negative,train,i am unhappy with the interface
+T045,topic_interface,The interface is bad.,negative,train,the interface is bad
+T046,topic_interface,I had an awful experience with the interface.,negative,train,i had an awful experience with the interface
+T047,topic_interface,The interface is disappointing.,negative,train,the interface is disappointing
+T048,topic_interface,I am frustrated by the interface.,negative,train,i am frustrated by the interface
+T049,topic_interface,The interface is unreliable.,negative,train,the interface is unreliable
+T050,topic_interface,I am dissatisfied with the interface.,negative,train,i am dissatisfied with the interface
+T051,topic_interface,The interface is available today.,neutral,train,the interface is available today
+T052,topic_interface,I tried the interface yesterday.,neutral,train,i tried the interface yesterday
+T053,topic_interface,The interface has a settings menu.,neutral,train,the interface ha a setting menu
+T054,topic_interface,The interface was released this week.,neutral,train,the interface wa released this week
+T055,topic_interface,I have installed the interface.,neutral,train,i have installed the interface
+T056,topic_interface,The interface has three sections.,neutral,train,the interface ha three section
+T057,topic_interface,The interface is on my device.,neutral,train,the interface is on my device
+T058,topic_interface,I opened the interface this morning.,neutral,train,i opened the interface this morning
+T059,topic_interface,The interface is listed on the website.,neutral,train,the interface is listed on the website
+T060,topic_interface,The interface is part of the package.,neutral,train,the interface is part of the package
+T061,topic_design,The design is amazing.,positive,train,the design is amazing
+T062,topic_design,I love this design.,positive,train,i love this design
+T063,topic_design,The design works really well.,positive,train,the design work really well
+T064,topic_design,I am happy with the design.,positive,train,i am happy with the design
+T065,topic_design,The design is excellent.,positive,train,the design is excellent
+T066,topic_design,I had a wonderful experience with the design.,positive,train,i had a wonderful experience with the design
+T067,topic_design,The design is good and easy to use.,positive,train,the design is good and easy to use
+T068,topic_design,I am impressed by the design.,positive,train,i am impressed by the design
+T069,topic_design,The design is awesome.,positive,train,the design is awesome
+T070,topic_design,I am satisfied with the design.,positive,train,i am satisfied with the design
+T071,topic_design,The design is terrible.,negative,train,the design is terrible
+T072,topic_design,I hate this design.,negative,train,i hate this design
+T073,topic_design,The design works very poorly.,negative,train,the design work very poorly
+T074,topic_design,I am unhappy with the design.,negative,train,i am unhappy with the design
+T075,topic_design,The design is bad.,negative,train,the design is bad
+T076,topic_design,I had an awful experience with the design.,negative,train,i had an awful experience with the design
+T077,topic_design,The design is disappointing.,negative,train,the design is disappointing
+T078,topic_design,I am frustrated by the design.,negative,train,i am frustrated by the design
+T079,topic_design,The design is unreliable.,negative,train,the design is unreliable
+T080,topic_design,I am dissatisfied with the design.,negative,train,i am dissatisfied with the design
+T081,topic_design,The design is available today.,neutral,train,the design is available today
+T082,topic_design,I tried the design yesterday.,neutral,train,i tried the design yesterday
+T083,topic_design,The design has a settings menu.,neutral,train,the design ha a setting menu
+T084,topic_design,The design was released this week.,neutral,train,the design wa released this week
+T085,topic_design,I have installed the design.,neutral,train,i have installed the design
+T086,topic_design,The design has three sections.,neutral,train,the design ha three section
+T087,topic_design,The design is on my device.,neutral,train,the design is on my device
+T088,topic_design,I opened the design this morning.,neutral,train,i opened the design this morning
+T089,topic_design,The design is listed on the website.,neutral,train,the design is listed on the website
+T090,topic_design,The design is part of the package.,neutral,train,the design is part of the package
+T091,topic_service,The service is amazing.,positive,train,the service is amazing
+T092,topic_service,I love this service.,positive,train,i love this service
+T093,topic_service,The service works really well.,positive,train,the service work really well
+T094,topic_service,I am happy with the service.,positive,train,i am happy with the service
+T095,topic_service,The service is excellent.,positive,train,the service is excellent
+T096,topic_service,I had a wonderful experience with the service.,positive,train,i had a wonderful experience with the service
+T097,topic_service,The service is good and easy to use.,positive,train,the service is good and easy to use
+T098,topic_service,I am impressed by the service.,positive,train,i am impressed by the service
+T099,topic_service,The service is awesome.,positive,train,the service is awesome
+T100,topic_service,I am satisfied with the service.,positive,train,i am satisfied with the service
+T101,topic_service,The service is terrible.,negative,train,the service is terrible
+T102,topic_service,I hate this service.,negative,train,i hate this service
+T103,topic_service,The service works very poorly.,negative,train,the service work very poorly
+T104,topic_service,I am unhappy with the service.,negative,train,i am unhappy with the service
+T105,topic_service,The service is bad.,negative,train,the service is bad
+T106,topic_service,I had an awful experience with the service.,negative,train,i had an awful experience with the service
+T107,topic_service,The service is disappointing.,negative,train,the service is disappointing
+T108,topic_service,I am frustrated by the service.,negative,train,i am frustrated by the service
+T109,topic_service,The service is unreliable.,negative,train,the service is unreliable
+T110,topic_service,I am dissatisfied with the service.,negative,train,i am dissatisfied with the service
+T111,topic_service,The service is available today.,neutral,train,the service is available today
+T112,topic_service,I tried the service yesterday.,neutral,train,i tried the service yesterday
+T113,topic_service,The service has a settings menu.,neutral,train,the service ha a setting menu
+T114,topic_service,The service was released this week.,neutral,train,the service wa released this week
+T115,topic_service,I have installed the service.,neutral,train,i have installed the service
+T116,topic_service,The service has three sections.,neutral,train,the service ha three section
+T117,topic_service,The service is on my device.,neutral,train,the service is on my device
+T118,topic_service,I opened the service this morning.,neutral,train,i opened the service this morning
+T119,topic_service,The service is listed on the website.,neutral,train,the service is listed on the website
+T120,topic_service,The service is part of the package.,neutral,train,the service is part of the package
+T121,topic_platform,The platform is amazing.,positive,train,the platform is amazing
+T122,topic_platform,I love this platform.,positive,train,i love this platform
+T123,topic_platform,The platform works really well.,positive,train,the platform work really well
+T124,topic_platform,I am happy with the platform.,positive,train,i am happy with the platform
+T125,topic_platform,The platform is excellent.,positive,train,the platform is excellent
+T126,topic_platform,I had a wonderful experience with the platform.,positive,train,i had a wonderful experience with the platform
+T127,topic_platform,The platform is good and easy to use.,positive,train,the platform is good and easy to use
+T128,topic_platform,I am impressed by the platform.,positive,train,i am impressed by the platform
+T129,topic_platform,The platform is awesome.,positive,train,the platform is awesome
+T130,topic_platform,I am satisfied with the platform.,positive,train,i am satisfied with the platform
+T131,topic_platform,The platform is terrible.,negative,train,the platform is terrible
+T132,topic_platform,I hate this platform.,negative,train,i hate this platform
+T133,topic_platform,The platform works very poorly.,negative,train,the platform work very poorly
+T134,topic_platform,I am unhappy with the platform.,negative,train,i am unhappy with the platform
+T135,topic_platform,The platform is bad.,negative,train,the platform is bad
+T136,topic_platform,I had an awful experience with the platform.,negative,train,i had an awful experience with the platform
+T137,topic_platform,The platform is disappointing.,negative,train,the platform is disappointing
+T138,topic_platform,I am frustrated by the platform.,negative,train,i am frustrated by the platform
+T139,topic_platform,The platform is unreliable.,negative,train,the platform is unreliable
+T140,topic_platform,I am dissatisfied with the platform.,negative,train,i am dissatisfied with the platform
+T141,topic_platform,The platform is available today.,neutral,train,the platform is available today
+T142,topic_platform,I tried the platform yesterday.,neutral,train,i tried the platform yesterday
+T143,topic_platform,The platform has a settings menu.,neutral,train,the platform ha a setting menu
+T144,topic_platform,The platform was released this week.,neutral,train,the platform wa released this week
+T145,topic_platform,I have installed the platform.,neutral,train,i have installed the platform
+T146,topic_platform,The platform has three sections.,neutral,train,the platform ha three section
+T147,topic_platform,The platform is on my device.,neutral,train,the platform is on my device
+T148,topic_platform,I opened the platform this morning.,neutral,train,i opened the platform this morning
+T149,topic_platform,The platform is listed on the website.,neutral,train,the platform is listed on the website
+T150,topic_platform,The platform is part of the package.,neutral,train,the platform is part of the package
+T151,topic_dashboard,The dashboard is amazing.,positive,train,the dashboard is amazing
+T152,topic_dashboard,I love this dashboard.,positive,train,i love this dashboard
+T153,topic_dashboard,The dashboard works really well.,positive,train,the dashboard work really well
+T154,topic_dashboard,I am happy with the dashboard.,positive,train,i am happy with the dashboard
+T155,topic_dashboard,The dashboard is excellent.,positive,train,the dashboard is excellent
+T156,topic_dashboard,I had a wonderful experience with the dashboard.,positive,train,i had a wonderful experience with the dashboard
+T157,topic_dashboard,The dashboard is good and easy to use.,positive,train,the dashboard is good and easy to use
+T158,topic_dashboard,I am impressed by the dashboard.,positive,train,i am impressed by the dashboard
+T159,topic_dashboard,The dashboard is awesome.,positive,train,the dashboard is awesome
+T160,topic_dashboard,I am satisfied with the dashboard.,positive,train,i am satisfied with the dashboard
+T161,topic_dashboard,The dashboard is terrible.,negative,train,the dashboard is terrible
+T162,topic_dashboard,I hate this dashboard.,negative,train,i hate this dashboard
+T163,topic_dashboard,The dashboard works very poorly.,negative,train,the dashboard work very poorly
+T164,topic_dashboard,I am unhappy with the dashboard.,negative,train,i am unhappy with the dashboard
+T165,topic_dashboard,The dashboard is bad.,negative,train,the dashboard is bad
+T166,topic_dashboard,I had an awful experience with the dashboard.,negative,train,i had an awful experience with the dashboard
+T167,topic_dashboard,The dashboard is disappointing.,negative,train,the dashboard is disappointing
+T168,topic_dashboard,I am frustrated by the dashboard.,negative,train,i am frustrated by the dashboard
+T169,topic_dashboard,The dashboard is unreliable.,negative,train,the dashboard is unreliable
+T170,topic_dashboard,I am dissatisfied with the dashboard.,negative,train,i am dissatisfied with the dashboard
+T171,topic_dashboard,The dashboard is available today.,neutral,train,the dashboard is available today
+T172,topic_dashboard,I tried the dashboard yesterday.,neutral,train,i tried the dashboard yesterday
+T173,topic_dashboard,The dashboard has a settings menu.,neutral,train,the dashboard ha a setting menu
+T174,topic_dashboard,The dashboard was released this week.,neutral,train,the dashboard wa released this week
+T175,topic_dashboard,I have installed the dashboard.,neutral,train,i have installed the dashboard
+T176,topic_dashboard,The dashboard has three sections.,neutral,train,the dashboard ha three section
+T177,topic_dashboard,The dashboard is on my device.,neutral,train,the dashboard is on my device
+T178,topic_dashboard,I opened the dashboard this morning.,neutral,train,i opened the dashboard this morning
+T179,topic_dashboard,The dashboard is listed on the website.,neutral,train,the dashboard is listed on the website
+T180,topic_dashboard,The dashboard is part of the package.,neutral,train,the dashboard is part of the package
+T181,topic_device,The device is amazing.,positive,train,the device is amazing
+T182,topic_device,I love this device.,positive,train,i love this device
+T183,topic_device,The device works really well.,positive,train,the device work really well
+T184,topic_device,I am happy with the device.,positive,train,i am happy with the device
+T185,topic_device,The device is excellent.,positive,train,the device is excellent
+T186,topic_device,I had a wonderful experience with the device.,positive,train,i had a wonderful experience with the device
+T187,topic_device,The device is good and easy to use.,positive,train,the device is good and easy to use
+T188,topic_device,I am impressed by the device.,positive,train,i am impressed by the device
+T189,topic_device,The device is awesome.,positive,train,the device is awesome
+T190,topic_device,I am satisfied with the device.,positive,train,i am satisfied with the device
+T191,topic_device,The device is terrible.,negative,train,the device is terrible
+T192,topic_device,I hate this device.,negative,train,i hate this device
+T193,topic_device,The device works very poorly.,negative,train,the device work very poorly
+T194,topic_device,I am unhappy with the device.,negative,train,i am unhappy with the device
+T195,topic_device,The device is bad.,negative,train,the device is bad
+T196,topic_device,I had an awful experience with the device.,negative,train,i had an awful experience with the device
+T197,topic_device,The device is disappointing.,negative,train,the device is disappointing
+T198,topic_device,I am frustrated by the device.,negative,train,i am frustrated by the device
+T199,topic_device,The device is unreliable.,negative,train,the device is unreliable
+T200,topic_device,I am dissatisfied with the device.,negative,train,i am dissatisfied with the device
+T201,topic_device,The device is available today.,neutral,train,the device is available today
+T202,topic_device,I tried the device yesterday.,neutral,train,i tried the device yesterday
+T203,topic_device,The device has a settings menu.,neutral,train,the device ha a setting menu
+T204,topic_device,The device was released this week.,neutral,train,the device wa released this week
+T205,topic_device,I have installed the device.,neutral,train,i have installed the device
+T206,topic_device,The device has three sections.,neutral,train,the device ha three section
+T207,topic_device,The device is on my device.,neutral,train,the device is on my device
+T208,topic_device,I opened the device this morning.,neutral,train,i opened the device this morning
+T209,topic_device,The device is listed on the website.,neutral,train,the device is listed on the website
+T210,topic_device,The device is part of the package.,neutral,train,the device is part of the package
+T211,topic_extension,The extension is amazing.,positive,train,the extension is amazing
+T212,topic_extension,I love this extension.,positive,train,i love this extension
+T213,topic_extension,The extension works really well.,positive,train,the extension work really well
+T214,topic_extension,I am happy with the extension.,positive,train,i am happy with the extension
+T215,topic_extension,The extension is excellent.,positive,train,the extension is excellent
+T216,topic_extension,I had a wonderful experience with the extension.,positive,train,i had a wonderful experience with the extension
+T217,topic_extension,The extension is good and easy to use.,positive,train,the extension is good and easy to use
+T218,topic_extension,I am impressed by the extension.,positive,train,i am impressed by the extension
+T219,topic_extension,The extension is awesome.,positive,train,the extension is awesome
+T220,topic_extension,I am satisfied with the extension.,positive,train,i am satisfied with the extension
+T221,topic_extension,The extension is terrible.,negative,train,the extension is terrible
+T222,topic_extension,I hate this extension.,negative,train,i hate this extension
+T223,topic_extension,The extension works very poorly.,negative,train,the extension work very poorly
+T224,topic_extension,I am unhappy with the extension.,negative,train,i am unhappy with the extension
+T225,topic_extension,The extension is bad.,negative,train,the extension is bad
+T226,topic_extension,I had an awful experience with the extension.,negative,train,i had an awful experience with the extension
+T227,topic_extension,The extension is disappointing.,negative,train,the extension is disappointing
+T228,topic_extension,I am frustrated by the extension.,negative,train,i am frustrated by the extension
+T229,topic_extension,The extension is unreliable.,negative,train,the extension is unreliable
+T230,topic_extension,I am dissatisfied with the extension.,negative,train,i am dissatisfied with the extension
+T231,topic_extension,The extension is available today.,neutral,train,the extension is available today
+T232,topic_extension,I tried the extension yesterday.,neutral,train,i tried the extension yesterday
+T233,topic_extension,The extension has a settings menu.,neutral,train,the extension ha a setting menu
+T234,topic_extension,The extension was released this week.,neutral,train,the extension wa released this week
+T235,topic_extension,I have installed the extension.,neutral,train,i have installed the extension
+T236,topic_extension,The extension has three sections.,neutral,train,the extension ha three section
+T237,topic_extension,The extension is on my device.,neutral,train,the extension is on my device
+T238,topic_extension,I opened the extension this morning.,neutral,train,i opened the extension this morning
+T239,topic_extension,The extension is listed on the website.,neutral,train,the extension is listed on the website
+T240,topic_extension,The extension is part of the package.,neutral,train,the extension is part of the package
+T241,topic_software,The software is amazing.,positive,train,the software is amazing
+T242,topic_software,I love this software.,positive,train,i love this software
+T243,topic_software,The software works really well.,positive,train,the software work really well
+T244,topic_software,I am happy with the software.,positive,train,i am happy with the software
+T245,topic_software,The software is excellent.,positive,train,the software is excellent
+T246,topic_software,I had a wonderful experience with the software.,positive,train,i had a wonderful experience with the software
+T247,topic_software,The software is good and easy to use.,positive,train,the software is good and easy to use
+T248,topic_software,I am impressed by the software.,positive,train,i am impressed by the software
+T249,topic_software,The software is awesome.,positive,train,the software is awesome
+T250,topic_software,I am satisfied with the software.,positive,train,i am satisfied with the software
+T251,topic_software,The software is terrible.,negative,train,the software is terrible
+T252,topic_software,I hate this software.,negative,train,i hate this software
+T253,topic_software,The software works very poorly.,negative,train,the software work very poorly
+T254,topic_software,I am unhappy with the software.,negative,train,i am unhappy with the software
+T255,topic_software,The software is bad.,negative,train,the software is bad
+T256,topic_software,I had an awful experience with the software.,negative,train,i had an awful experience with the software
+T257,topic_software,The software is disappointing.,negative,train,the software is disappointing
+T258,topic_software,I am frustrated by the software.,negative,train,i am frustrated by the software
+T259,topic_software,The software is unreliable.,negative,train,the software is unreliable
+T260,topic_software,I am dissatisfied with the software.,negative,train,i am dissatisfied with the software
+T261,topic_software,The software is available today.,neutral,train,the software is available today
+T262,topic_software,I tried the software yesterday.,neutral,train,i tried the software yesterday
+T263,topic_software,The software has a settings menu.,neutral,train,the software ha a setting menu
+T264,topic_software,The software was released this week.,neutral,train,the software wa released this week
+T265,topic_software,I have installed the software.,neutral,train,i have installed the software
+T266,topic_software,The software has three sections.,neutral,train,the software ha three section
+T267,topic_software,The software is on my device.,neutral,train,the software is on my device
+T268,topic_software,I opened the software this morning.,neutral,train,i opened the software this morning
+T269,topic_software,The software is listed on the website.,neutral,train,the software is listed on the website
+T270,topic_software,The software is part of the package.,neutral,train,the software is part of the package
+T271,topic_application,The application is amazing.,positive,train,the application is amazing
+T272,topic_application,I love this application.,positive,train,i love this application
+T273,topic_application,The application works really well.,positive,train,the application work really well
+T274,topic_application,I am happy with the application.,positive,train,i am happy with the application
+T275,topic_application,The application is excellent.,positive,train,the application is excellent
+T276,topic_application,I had a wonderful experience with the application.,positive,train,i had a wonderful experience with the application
+T277,topic_application,The application is good and easy to use.,positive,train,the application is good and easy to use
+T278,topic_application,I am impressed by the application.,positive,train,i am impressed by the application
+T279,topic_application,The application is awesome.,positive,train,the application is awesome
+T280,topic_application,I am satisfied with the application.,positive,train,i am satisfied with the application
+T281,topic_application,The application is terrible.,negative,train,the application is terrible
+T282,topic_application,I hate this application.,negative,train,i hate this application
+T283,topic_application,The application works very poorly.,negative,train,the application work very poorly
+T284,topic_application,I am unhappy with the application.,negative,train,i am unhappy with the application
+T285,topic_application,The application is bad.,negative,train,the application is bad
+T286,topic_application,I had an awful experience with the application.,negative,train,i had an awful experience with the application
+T287,topic_application,The application is disappointing.,negative,train,the application is disappointing
+T288,topic_application,I am frustrated by the application.,negative,train,i am frustrated by the application
+T289,topic_application,The application is unreliable.,negative,train,the application is unreliable
+T290,topic_application,I am dissatisfied with the application.,negative,train,i am dissatisfied with the application
+T291,topic_application,The application is available today.,neutral,train,the application is available today
+T292,topic_application,I tried the application yesterday.,neutral,train,i tried the application yesterday
+T293,topic_application,The application has a settings menu.,neutral,train,the application ha a setting menu
+T294,topic_application,The application was released this week.,neutral,train,the application wa released this week
+T295,topic_application,I have installed the application.,neutral,train,i have installed the application
+T296,topic_application,The application has three sections.,neutral,train,the application ha three section
+T297,topic_application,The application is on my device.,neutral,train,the application is on my device
+T298,topic_application,I opened the application this morning.,neutral,train,i opened the application this morning
+T299,topic_application,The application is listed on the website.,neutral,train,the application is listed on the website
+T300,topic_application,The application is part of the package.,neutral,train,the application is part of the package
+T301,topic_portal,The portal is amazing.,positive,train,the portal is amazing
+T302,topic_portal,I love this portal.,positive,train,i love this portal
+T303,topic_portal,The portal works really well.,positive,train,the portal work really well
+T304,topic_portal,I am happy with the portal.,positive,train,i am happy with the portal
+T305,topic_portal,The portal is excellent.,positive,train,the portal is excellent
+T306,topic_portal,I had a wonderful experience with the portal.,positive,train,i had a wonderful experience with the portal
+T307,topic_portal,The portal is good and easy to use.,positive,train,the portal is good and easy to use
+T308,topic_portal,I am impressed by the portal.,positive,train,i am impressed by the portal
+T309,topic_portal,The portal is awesome.,positive,train,the portal is awesome
+T310,topic_portal,I am satisfied with the portal.,positive,train,i am satisfied with the portal
+T311,topic_portal,The portal is terrible.,negative,train,the portal is terrible
+T312,topic_portal,I hate this portal.,negative,train,i hate this portal
+T313,topic_portal,The portal works very poorly.,negative,train,the portal work very poorly
+T314,topic_portal,I am unhappy with the portal.,negative,train,i am unhappy with the portal
+T315,topic_portal,The portal is bad.,negative,train,the portal is bad
+T316,topic_portal,I had an awful experience with the portal.,negative,train,i had an awful experience with the portal
+T317,topic_portal,The portal is disappointing.,negative,train,the portal is disappointing
+T318,topic_portal,I am frustrated by the portal.,negative,train,i am frustrated by the portal
+T319,topic_portal,The portal is unreliable.,negative,train,the portal is unreliable
+T320,topic_portal,I am dissatisfied with the portal.,negative,train,i am dissatisfied with the portal
+T321,topic_portal,The portal is available today.,neutral,train,the portal is available today
+T322,topic_portal,I tried the portal yesterday.,neutral,train,i tried the portal yesterday
+T323,topic_portal,The portal has a settings menu.,neutral,train,the portal ha a setting menu
+T324,topic_portal,The portal was released this week.,neutral,train,the portal wa released this week
+T325,topic_portal,I have installed the portal.,neutral,train,i have installed the portal
+T326,topic_portal,The portal has three sections.,neutral,train,the portal ha three section
+T327,topic_portal,The portal is on my device.,neutral,train,the portal is on my device
+T328,topic_portal,I opened the portal this morning.,neutral,train,i opened the portal this morning
+T329,topic_portal,The portal is listed on the website.,neutral,train,the portal is listed on the website
+T330,topic_portal,The portal is part of the package.,neutral,train,the portal is part of the package
+T331,topic_tool,The tool is amazing.,positive,train,the tool is amazing
+T332,topic_tool,I love this tool.,positive,train,i love this tool
+T333,topic_tool,The tool works really well.,positive,train,the tool work really well
+T334,topic_tool,I am happy with the tool.,positive,train,i am happy with the tool
+T335,topic_tool,The tool is excellent.,positive,train,the tool is excellent
+T336,topic_tool,I had a wonderful experience with the tool.,positive,train,i had a wonderful experience with the tool
+T337,topic_tool,The tool is good and easy to use.,positive,train,the tool is good and easy to use
+T338,topic_tool,I am impressed by the tool.,positive,train,i am impressed by the tool
+T339,topic_tool,The tool is awesome.,positive,train,the tool is awesome
+T340,topic_tool,I am satisfied with the tool.,positive,train,i am satisfied with the tool
+T341,topic_tool,The tool is terrible.,negative,train,the tool is terrible
+T342,topic_tool,I hate this tool.,negative,train,i hate this tool
+T343,topic_tool,The tool works very poorly.,negative,train,the tool work very poorly
+T344,topic_tool,I am unhappy with the tool.,negative,train,i am unhappy with the tool
+T345,topic_tool,The tool is bad.,negative,train,the tool is bad
+T346,topic_tool,I had an awful experience with the tool.,negative,train,i had an awful experience with the tool
+T347,topic_tool,The tool is disappointing.,negative,train,the tool is disappointing
+T348,topic_tool,I am frustrated by the tool.,negative,train,i am frustrated by the tool
+T349,topic_tool,The tool is unreliable.,negative,train,the tool is unreliable
+T350,topic_tool,I am dissatisfied with the tool.,negative,train,i am dissatisfied with the tool
+T351,topic_tool,The tool is available today.,neutral,train,the tool is available today
+T352,topic_tool,I tried the tool yesterday.,neutral,train,i tried the tool yesterday
+T353,topic_tool,The tool has a settings menu.,neutral,train,the tool ha a setting menu
+T354,topic_tool,The tool was released this week.,neutral,train,the tool wa released this week
+T355,topic_tool,I have installed the tool.,neutral,train,i have installed the tool
+T356,topic_tool,The tool has three sections.,neutral,train,the tool ha three section
+T357,topic_tool,The tool is on my device.,neutral,train,the tool is on my device
+T358,topic_tool,I opened the tool this morning.,neutral,train,i opened the tool this morning
+T359,topic_tool,The tool is listed on the website.,neutral,train,the tool is listed on the website
+T360,topic_tool,The tool is part of the package.,neutral,train,the tool is part of the package
+T361,topic_website,The website is amazing.,positive,train,the website is amazing
+T362,topic_website,I love this website.,positive,train,i love this website
+T363,topic_website,The website works really well.,positive,train,the website work really well
+T364,topic_website,I am happy with the website.,positive,train,i am happy with the website
+T365,topic_website,The website is excellent.,positive,train,the website is excellent
+T366,topic_website,I had a wonderful experience with the website.,positive,train,i had a wonderful experience with the website
+T367,topic_website,The website is good and easy to use.,positive,train,the website is good and easy to use
+T368,topic_website,I am impressed by the website.,positive,train,i am impressed by the website
+T369,topic_website,The website is awesome.,positive,train,the website is awesome
+T370,topic_website,I am satisfied with the website.,positive,train,i am satisfied with the website
+T371,topic_website,The website is terrible.,negative,train,the website is terrible
+T372,topic_website,I hate this website.,negative,train,i hate this website
+T373,topic_website,The website works very poorly.,negative,train,the website work very poorly
+T374,topic_website,I am unhappy with the website.,negative,train,i am unhappy with the website
+T375,topic_website,The website is bad.,negative,train,the website is bad
+T376,topic_website,I had an awful experience with the website.,negative,train,i had an awful experience with the website
+T377,topic_website,The website is disappointing.,negative,train,the website is disappointing
+T378,topic_website,I am frustrated by the website.,negative,train,i am frustrated by the website
+T379,topic_website,The website is unreliable.,negative,train,the website is unreliable
+T380,topic_website,I am dissatisfied with the website.,negative,train,i am dissatisfied with the website
+T381,topic_website,The website is available today.,neutral,train,the website is available today
+T382,topic_website,I tried the website yesterday.,neutral,train,i tried the website yesterday
+T383,topic_website,The website has a settings menu.,neutral,train,the website ha a setting menu
+T384,topic_website,The website was released this week.,neutral,train,the website wa released this week
+T385,topic_website,I have installed the website.,neutral,train,i have installed the website
+T386,topic_website,The website has three sections.,neutral,train,the website ha three section
+T387,topic_website,The website is on my device.,neutral,train,the website is on my device
+T388,topic_website,I opened the website this morning.,neutral,train,i opened the website this morning
+T389,topic_website,The website is listed on the website.,neutral,train,the website is listed on the website
+T390,topic_website,The website is part of the package.,neutral,train,the website is part of the package
+T391,topic_program,The program is amazing.,positive,train,the program is amazing
+T392,topic_program,I love this program.,positive,train,i love this program
+T393,topic_program,The program works really well.,positive,train,the program work really well
+T394,topic_program,I am happy with the program.,positive,train,i am happy with the program
+T395,topic_program,The program is excellent.,positive,train,the program is excellent
+T396,topic_program,I had a wonderful experience with the program.,positive,train,i had a wonderful experience with the program
+T397,topic_program,The program is good and easy to use.,positive,train,the program is good and easy to use
+T398,topic_program,I am impressed by the program.,positive,train,i am impressed by the program
+T399,topic_program,The program is awesome.,positive,train,the program is awesome
+T400,topic_program,I am satisfied with the program.,positive,train,i am satisfied with the program
+T401,topic_program,The program is terrible.,negative,train,the program is terrible
+T402,topic_program,I hate this program.,negative,train,i hate this program
+T403,topic_program,The program works very poorly.,negative,train,the program work very poorly
+T404,topic_program,I am unhappy with the program.,negative,train,i am unhappy with the program
+T405,topic_program,The program is bad.,negative,train,the program is bad
+T406,topic_program,I had an awful experience with the program.,negative,train,i had an awful experience with the program
+T407,topic_program,The program is disappointing.,negative,train,the program is disappointing
+T408,topic_program,I am frustrated by the program.,negative,train,i am frustrated by the program
+T409,topic_program,The program is unreliable.,negative,train,the program is unreliable
+T410,topic_program,I am dissatisfied with the program.,negative,train,i am dissatisfied with the program
+T411,topic_program,The program is available today.,neutral,train,the program is available today
+T412,topic_program,I tried the program yesterday.,neutral,train,i tried the program yesterday
+T413,topic_program,The program has a settings menu.,neutral,train,the program ha a setting menu
+T414,topic_program,The program was released this week.,neutral,train,the program wa released this week
+T415,topic_program,I have installed the program.,neutral,train,i have installed the program
+T416,topic_program,The program has three sections.,neutral,train,the program ha three section
+T417,topic_program,The program is on my device.,neutral,train,the program is on my device
+T418,topic_program,I opened the program this morning.,neutral,train,i opened the program this morning
+T419,topic_program,The program is listed on the website.,neutral,train,the program is listed on the website
+T420,topic_program,The program is part of the package.,neutral,train,the program is part of the package
+T421,topic_update,The update is amazing.,positive,validation,the update is amazing
+T422,topic_update,I love this update.,positive,validation,i love this update
+T423,topic_update,The update works really well.,positive,validation,the update work really well
+T424,topic_update,I am happy with the update.,positive,validation,i am happy with the update
+T425,topic_update,The update is excellent.,positive,validation,the update is excellent
+T426,topic_update,I had a wonderful experience with the update.,positive,validation,i had a wonderful experience with the update
+T427,topic_update,The update is good and easy to use.,positive,validation,the update is good and easy to use
+T428,topic_update,I am impressed by the update.,positive,validation,i am impressed by the update
+T429,topic_update,The update is awesome.,positive,validation,the update is awesome
+T430,topic_update,I am satisfied with the update.,positive,validation,i am satisfied with the update
+T431,topic_update,The update is terrible.,negative,validation,the update is terrible
+T432,topic_update,I hate this update.,negative,validation,i hate this update
+T433,topic_update,The update works very poorly.,negative,validation,the update work very poorly
+T434,topic_update,I am unhappy with the update.,negative,validation,i am unhappy with the update
+T435,topic_update,The update is bad.,negative,validation,the update is bad
+T436,topic_update,I had an awful experience with the update.,negative,validation,i had an awful experience with the update
+T437,topic_update,The update is disappointing.,negative,validation,the update is disappointing
+T438,topic_update,I am frustrated by the update.,negative,validation,i am frustrated by the update
+T439,topic_update,The update is unreliable.,negative,validation,the update is unreliable
+T440,topic_update,I am dissatisfied with the update.,negative,validation,i am dissatisfied with the update
+T441,topic_update,The update is available today.,neutral,validation,the update is available today
+T442,topic_update,I tried the update yesterday.,neutral,validation,i tried the update yesterday
+T443,topic_update,The update has a settings menu.,neutral,validation,the update ha a setting menu
+T444,topic_update,The update was released this week.,neutral,validation,the update wa released this week
+T445,topic_update,I have installed the update.,neutral,validation,i have installed the update
+T446,topic_update,The update has three sections.,neutral,validation,the update ha three section
+T447,topic_update,The update is on my device.,neutral,validation,the update is on my device
+T448,topic_update,I opened the update this morning.,neutral,validation,i opened the update this morning
+T449,topic_update,The update is listed on the website.,neutral,validation,the update is listed on the website
+T450,topic_update,The update is part of the package.,neutral,validation,the update is part of the package
+T451,topic_browser,The browser is amazing.,positive,validation,the browser is amazing
+T452,topic_browser,I love this browser.,positive,validation,i love this browser
+T453,topic_browser,The browser works really well.,positive,validation,the browser work really well
+T454,topic_browser,I am happy with the browser.,positive,validation,i am happy with the browser
+T455,topic_browser,The browser is excellent.,positive,validation,the browser is excellent
+T456,topic_browser,I had a wonderful experience with the browser.,positive,validation,i had a wonderful experience with the browser
+T457,topic_browser,The browser is good and easy to use.,positive,validation,the browser is good and easy to use
+T458,topic_browser,I am impressed by the browser.,positive,validation,i am impressed by the browser
+T459,topic_browser,The browser is awesome.,positive,validation,the browser is awesome
+T460,topic_browser,I am satisfied with the browser.,positive,validation,i am satisfied with the browser
+T461,topic_browser,The browser is terrible.,negative,validation,the browser is terrible
+T462,topic_browser,I hate this browser.,negative,validation,i hate this browser
+T463,topic_browser,The browser works very poorly.,negative,validation,the browser work very poorly
+T464,topic_browser,I am unhappy with the browser.,negative,validation,i am unhappy with the browser
+T465,topic_browser,The browser is bad.,negative,validation,the browser is bad
+T466,topic_browser,I had an awful experience with the browser.,negative,validation,i had an awful experience with the browser
+T467,topic_browser,The browser is disappointing.,negative,validation,the browser is disappointing
+T468,topic_browser,I am frustrated by the browser.,negative,validation,i am frustrated by the browser
+T469,topic_browser,The browser is unreliable.,negative,validation,the browser is unreliable
+T470,topic_browser,I am dissatisfied with the browser.,negative,validation,i am dissatisfied with the browser
+T471,topic_browser,The browser is available today.,neutral,validation,the browser is available today
+T472,topic_browser,I tried the browser yesterday.,neutral,validation,i tried the browser yesterday
+T473,topic_browser,The browser has a settings menu.,neutral,validation,the browser ha a setting menu
+T474,topic_browser,The browser was released this week.,neutral,validation,the browser wa released this week
+T475,topic_browser,I have installed the browser.,neutral,validation,i have installed the browser
+T476,topic_browser,The browser has three sections.,neutral,validation,the browser ha three section
+T477,topic_browser,The browser is on my device.,neutral,validation,the browser is on my device
+T478,topic_browser,I opened the browser this morning.,neutral,validation,i opened the browser this morning
+T479,topic_browser,The browser is listed on the website.,neutral,validation,the browser is listed on the website
+T480,topic_browser,The browser is part of the package.,neutral,validation,the browser is part of the package
+T481,topic_system,The system is amazing.,positive,validation,the system is amazing
+T482,topic_system,I love this system.,positive,validation,i love this system
+T483,topic_system,The system works really well.,positive,validation,the system work really well
+T484,topic_system,I am happy with the system.,positive,validation,i am happy with the system
+T485,topic_system,The system is excellent.,positive,validation,the system is excellent
+T486,topic_system,I had a wonderful experience with the system.,positive,validation,i had a wonderful experience with the system
+T487,topic_system,The system is good and easy to use.,positive,validation,the system is good and easy to use
+T488,topic_system,I am impressed by the system.,positive,validation,i am impressed by the system
+T489,topic_system,The system is awesome.,positive,validation,the system is awesome
+T490,topic_system,I am satisfied with the system.,positive,validation,i am satisfied with the system
+T491,topic_system,The system is terrible.,negative,validation,the system is terrible
+T492,topic_system,I hate this system.,negative,validation,i hate this system
+T493,topic_system,The system works very poorly.,negative,validation,the system work very poorly
+T494,topic_system,I am unhappy with the system.,negative,validation,i am unhappy with the system
+T495,topic_system,The system is bad.,negative,validation,the system is bad
+T496,topic_system,I had an awful experience with the system.,negative,validation,i had an awful experience with the system
+T497,topic_system,The system is disappointing.,negative,validation,the system is disappointing
+T498,topic_system,I am frustrated by the system.,negative,validation,i am frustrated by the system
+T499,topic_system,The system is unreliable.,negative,validation,the system is unreliable
+T500,topic_system,I am dissatisfied with the system.,negative,validation,i am dissatisfied with the system
+T501,topic_system,The system is available today.,neutral,validation,the system is available today
+T502,topic_system,I tried the system yesterday.,neutral,validation,i tried the system yesterday
+T503,topic_system,The system has a settings menu.,neutral,validation,the system ha a setting menu
+T504,topic_system,The system was released this week.,neutral,validation,the system wa released this week
+T505,topic_system,I have installed the system.,neutral,validation,i have installed the system
+T506,topic_system,The system has three sections.,neutral,validation,the system ha three section
+T507,topic_system,The system is on my device.,neutral,validation,the system is on my device
+T508,topic_system,I opened the system this morning.,neutral,validation,i opened the system this morning
+T509,topic_system,The system is listed on the website.,neutral,validation,the system is listed on the website
+T510,topic_system,The system is part of the package.,neutral,validation,the system is part of the package
+T511,topic_feature,The feature is amazing.,positive,test,the feature is amazing
+T512,topic_feature,I love this feature.,positive,test,i love this feature
+T513,topic_feature,The feature works really well.,positive,test,the feature work really well
+T514,topic_feature,I am happy with the feature.,positive,test,i am happy with the feature
+T515,topic_feature,The feature is excellent.,positive,test,the feature is excellent
+T516,topic_feature,I had a wonderful experience with the feature.,positive,test,i had a wonderful experience with the feature
+T517,topic_feature,The feature is good and easy to use.,positive,test,the feature is good and easy to use
+T518,topic_feature,I am impressed by the feature.,positive,test,i am impressed by the feature
+T519,topic_feature,The feature is awesome.,positive,test,the feature is awesome
+T520,topic_feature,I am satisfied with the feature.,positive,test,i am satisfied with the feature
+T521,topic_feature,The feature is terrible.,negative,test,the feature is terrible
+T522,topic_feature,I hate this feature.,negative,test,i hate this feature
+T523,topic_feature,The feature works very poorly.,negative,test,the feature work very poorly
+T524,topic_feature,I am unhappy with the feature.,negative,test,i am unhappy with the feature
+T525,topic_feature,The feature is bad.,negative,test,the feature is bad
+T526,topic_feature,I had an awful experience with the feature.,negative,test,i had an awful experience with the feature
+T527,topic_feature,The feature is disappointing.,negative,test,the feature is disappointing
+T528,topic_feature,I am frustrated by the feature.,negative,test,i am frustrated by the feature
+T529,topic_feature,The feature is unreliable.,negative,test,the feature is unreliable
+T530,topic_feature,I am dissatisfied with the feature.,negative,test,i am dissatisfied with the feature
+T531,topic_feature,The feature is available today.,neutral,test,the feature is available today
+T532,topic_feature,I tried the feature yesterday.,neutral,test,i tried the feature yesterday
+T533,topic_feature,The feature has a settings menu.,neutral,test,the feature ha a setting menu
+T534,topic_feature,The feature was released this week.,neutral,test,the feature wa released this week
+T535,topic_feature,I have installed the feature.,neutral,test,i have installed the feature
+T536,topic_feature,The feature has three sections.,neutral,test,the feature ha three section
+T537,topic_feature,The feature is on my device.,neutral,test,the feature is on my device
+T538,topic_feature,I opened the feature this morning.,neutral,test,i opened the feature this morning
+T539,topic_feature,The feature is listed on the website.,neutral,test,the feature is listed on the website
+T540,topic_feature,The feature is part of the package.,neutral,test,the feature is part of the package
+T541,topic_app,The app is amazing.,positive,test,the app is amazing
+T542,topic_app,I love this app.,positive,test,i love this app
+T543,topic_app,The app works really well.,positive,test,the app work really well
+T544,topic_app,I am happy with the app.,positive,test,i am happy with the app
+T545,topic_app,The app is excellent.,positive,test,the app is excellent
+T546,topic_app,I had a wonderful experience with the app.,positive,test,i had a wonderful experience with the app
+T547,topic_app,The app is good and easy to use.,positive,test,the app is good and easy to use
+T548,topic_app,I am impressed by the app.,positive,test,i am impressed by the app
+T549,topic_app,The app is awesome.,positive,test,the app is awesome
+T550,topic_app,I am satisfied with the app.,positive,test,i am satisfied with the app
+T551,topic_app,The app is terrible.,negative,test,the app is terrible
+T552,topic_app,I hate this app.,negative,test,i hate this app
+T553,topic_app,The app works very poorly.,negative,test,the app work very poorly
+T554,topic_app,I am unhappy with the app.,negative,test,i am unhappy with the app
+T555,topic_app,The app is bad.,negative,test,the app is bad
+T556,topic_app,I had an awful experience with the app.,negative,test,i had an awful experience with the app
+T557,topic_app,The app is disappointing.,negative,test,the app is disappointing
+T558,topic_app,I am frustrated by the app.,negative,test,i am frustrated by the app
+T559,topic_app,The app is unreliable.,negative,test,the app is unreliable
+T560,topic_app,I am dissatisfied with the app.,negative,test,i am dissatisfied with the app
+T561,topic_app,The app is available today.,neutral,test,the app is available today
+T562,topic_app,I tried the app yesterday.,neutral,test,i tried the app yesterday
+T563,topic_app,The app has a settings menu.,neutral,test,the app ha a setting menu
+T564,topic_app,The app was released this week.,neutral,test,the app wa released this week
+T565,topic_app,I have installed the app.,neutral,test,i have installed the app
+T566,topic_app,The app has three sections.,neutral,test,the app ha three section
+T567,topic_app,The app is on my device.,neutral,test,the app is on my device
+T568,topic_app,I opened the app this morning.,neutral,test,i opened the app this morning
+T569,topic_app,The app is listed on the website.,neutral,test,the app is listed on the website
+T570,topic_app,The app is part of the package.,neutral,test,the app is part of the package
+T571,topic_product,The product is amazing.,positive,test,the product is amazing
+T572,topic_product,I love this product.,positive,test,i love this product
+T573,topic_product,The product works really well.,positive,test,the product work really well
+T574,topic_product,I am happy with the product.,positive,test,i am happy with the product
+T575,topic_product,The product is excellent.,positive,test,the product is excellent
+T576,topic_product,I had a wonderful experience with the product.,positive,test,i had a wonderful experience with the product
+T577,topic_product,The product is good and easy to use.,positive,test,the product is good and easy to use
+T578,topic_product,I am impressed by the product.,positive,test,i am impressed by the product
+T579,topic_product,The product is awesome.,positive,test,the product is awesome
+T580,topic_product,I am satisfied with the product.,positive,test,i am satisfied with the product
+T581,topic_product,The product is terrible.,negative,test,the product is terrible
+T582,topic_product,I hate this product.,negative,test,i hate this product
+T583,topic_product,The product works very poorly.,negative,test,the product work very poorly
+T584,topic_product,I am unhappy with the product.,negative,test,i am unhappy with the product
+T585,topic_product,The product is bad.,negative,test,the product is bad
+T586,topic_product,I had an awful experience with the product.,negative,test,i had an awful experience with the product
+T587,topic_product,The product is disappointing.,negative,test,the product is disappointing
+T588,topic_product,I am frustrated by the product.,negative,test,i am frustrated by the product
+T589,topic_product,The product is unreliable.,negative,test,the product is unreliable
+T590,topic_product,I am dissatisfied with the product.,negative,test,i am dissatisfied with the product
+T591,topic_product,The product is available today.,neutral,test,the product is available today
+T592,topic_product,I tried the product yesterday.,neutral,test,i tried the product yesterday
+T593,topic_product,The product has a settings menu.,neutral,test,the product ha a setting menu
+T594,topic_product,The product was released this week.,neutral,test,the product wa released this week
+T595,topic_product,I have installed the product.,neutral,test,i have installed the product
+T596,topic_product,The product has three sections.,neutral,test,the product ha three section
+T597,topic_product,The product is on my device.,neutral,test,the product is on my device
+T598,topic_product,I opened the product this morning.,neutral,test,i opened the product this morning
+T599,topic_product,The product is listed on the website.,neutral,test,the product is listed on the website
+T600,topic_product,The product is part of the package.,neutral,test,the product is part of the package
