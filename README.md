@@ -1,112 +1,121 @@
+# Twitter Sentiment Analysis using NLP
 
+## 1. Project Overview
 
-1. Project Overview
+This project focuses on analyzing text and identifying its sentiment using Natural Language Processing (NLP) and Machine Learning.
 
-Social Media Sentiment Analysis is a Machine Learning project that analyses text and identifies its sentiment as Positive, Negative, or Neutral.
+The system classifies text into three sentiment categories:
+- Positive
+- Negative
+- Neutral
 
-The project uses Natural Language Processing (NLP) and Machine Learning to understand opinions expressed in text.
+It also provides an interactive web interface developed using Streamlit, allowing users to enter text and receive sentiment predictions.
 
-2. Objectives
+## 2. Project Objectives
 
-- Analyse text automatically.
-- Classify text into three sentiment categories.
-- Understand how NLP works in real-world applications.
-- Build an interactive frontend for sentiment prediction.
+- Clean and preprocess textual data.
+- Perform text preprocessing using regular expressions and lemmatization.
+- Convert text into numerical features using TF-IDF.
+- Train a Logistic Regression classification model.
+- Evaluate model performance.
+- Develop an interactive sentiment prediction application.
 
-3. Technologies Used
+## 3. Technologies Used
 
 - Python
 - Pandas
 - NLTK
 - Scikit-learn
-- TF-IDF Vectorizer
+- TF-IDF
 - Logistic Regression
 - Streamlit
-- Matplotlib
-- Seaborn
+- Joblib
 
-4. Project Structure
+## 4. Project Structure
 
-Sentiment_Analysis/
+```text
+Twitter_Sentiment_Analysis/
 │
-├── data/
-│   └── Texts_v2.csv
-│
-├── app.py
 ├── main.py
-├── generate_dataset.py
-├── improve_dataset.py
+├── app.py
+├── preprocessing.py
+├── Texts_v2.csv
 ├── sentiment_model.pkl
 ├── tfidf_vectorizer.pkl
-├── README.md
+├── requirements.txt
+└── README.md
+```
 
-5. Methodology
+## 5. Installation
 
-1. Dataset collection and preparation.
-2. Text preprocessing.
-3. Tokenization and lemmatization.
-4. Feature extraction using TF-IDF.
-5. Model training using Logistic Regression.
-6. Model evaluation.
-7. Sentiment prediction through Streamlit frontend.
+Clone the repository:
 
-6. Machine Learning Model
+```bash
+git clone https://github.com/anshikapatidar458-art/Twitter_Sentiment_Analysis.git
+```
 
-Algorithm: Logistic Regression
+Navigate to the project folder:
 
-Feature Extraction: TF-IDF Vectorizer
+```bash
+cd Twitter_Sentiment_Analysis
+```
 
-Sentiment Categories:
+Install the required dependencies:
 
-- Positive
-- Negative
-- Neutral
+```bash
+pip install -r requirements.txt
+```
 
-7. Frontend Features
+## 6. How to Run the Project
 
-- User-friendly interface.
-- Text input facility.
-- Sentiment prediction button.
-- Sentiment result display.
-- Confidence score display.
-- Clear input functionality.
+To train the model:
 
-8. Model Evaluation
+```bash
+python main.py
+```
+
+To launch the Streamlit application:
+
+```bash
+streamlit run app.py
+```
+
+Open the local URL displayed in the terminal to use the application.
+
+## 7. Machine Learning Approach
+
+The project uses the following workflow:
+
+1. Dataset loading and exploration.
+2. Text cleaning and preprocessing.
+3. Lemmatization.
+4. TF-IDF feature extraction.
+5. Logistic Regression model training.
+6. Model evaluation and sentiment prediction.
+
+## 8. Application Features
+
+- Text-based sentiment prediction.
+- Three sentiment categories: Positive, Negative and Neutral.
+- Interactive Streamlit interface.
+- Confidence scores for sentiment predictions.
+- Saved model and vectorizer for prediction.
+
+## 9. Model Evaluation
 
 The model is evaluated using:
-
 - Accuracy
 - Precision
 - Recall
 - F1-score
-- Confusion Matrix
+- Confusion matrix
 
-Reported test accuracy: [97%]
+Refer to the actual evaluation output from `main.py` for the final performance metrics.
 
-9. How to Run the Project
+## 10. Author
 
-Install dependencies
+**Anshika Patidar**
 
-pip install pandas nltk scikit-learn streamlit matplotlib seaborn joblib wordcloud
+Project: Twitter Sentiment Analysis using NLP
 
-Run the application
-
-streamlit run app.py
-
-Open the local URL displayed in your terminal.
-
-10. Future Improvements
-
-- Use larger and more diverse real-world datasets.
-- Improve prediction of complex sentences and negations.
-- Explore advanced NLP models.
-- Support multiple languages.
-- Deploy the application online.
-
-11. Conclusion
-
-This project demonstrates how Natural Language Processing and Machine Learning can be used to classify social media text into sentiment categories. It also provides an interactive interface for users to test sentiment predictions.
-
-12. Author
-
-Developed as a Machine Learning and NLP portfolio project.
+Developed as part of an internship project.
